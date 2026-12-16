@@ -1,0 +1,202 @@
+[
+  {
+    "randevu_id": 1,
+    "musteri_adi": "Ayşe Yılmaz",
+    "tarih": "01.12.2026",
+    "saat": "10:00",
+    "durum": "tamamlandı",
+    "hizmet": "Masaj",
+    "ucret": 800,
+    "maliyet": 300
+  },
+  {
+    "randevu_id": 2,
+    "musteri_adi": "Mehmet Kaya",
+    "tarih": "01.12.2026",
+    "saat": "14:00",
+    "durum": "tamamlandı",
+    "hizmet": "Kişisel Antrenman",
+    "ucret": 700,
+    "maliyet": 250
+  },
+  {
+    "randevu_id": 3,
+    "musteri_adi": "Zeynep Demir",
+    "tarih": "02.12.2026",
+    "saat": "11:00",
+    "durum": "tamamlandı",
+    "hizmet": "Yoga Dersi",
+    "ucret": 350,
+    "maliyet": 100
+  },
+  {
+    "randevu_id": 4,
+    "musteri_adi": "Ali Çelik",
+    "tarih": "03.12.2026",
+    "saat": "09:00",
+    "durum": "tamamlandı",
+    "hizmet": "Sauna",
+    "ucret": 400,
+    "maliyet": 120
+  },
+  {
+    "randevu_id": 5,
+    "musteri_adi": "Elif Şahin",
+    "tarih": "04.12.2026",
+    "saat": "15:00",
+    "durum": "tamamlandı",
+    "hizmet": "Cilt Bakımı",
+    "ucret": 900,
+    "maliyet": 400
+  },
+  {
+    "randevu_id": 6,
+    "musteri_adi": "Hakan Güneş",
+    "tarih": "05.12.2026",
+    "saat": "10:00",
+    "durum": "iptal",
+    "hizmet": "Masaj",
+    "ucret": 800,
+    "maliyet": 300
+  },
+  {
+    "randevu_id": 7,
+    "musteri_adi": "Burak Arslan",
+    "tarih": "07.12.2026",
+    "saat": "10:00",
+    "durum": "tamamlandı",
+    "hizmet": "Pilates",
+    "ucret": 450,
+    "maliyet": 150
+  },
+  {
+    "randevu_id": 8,
+    "musteri_adi": "Selin Aydın",
+    "tarih": "08.12.2026",
+    "saat": "13:00",
+    "durum": "tamamlandı",
+    "hizmet": "Masaj",
+    "ucret": 800,
+    "maliyet": 300
+  },
+  {
+    "randevu_id": 9,
+    "musteri_adi": "Can Öztürk",
+    "tarih": "09.12.2026",
+    "saat": "16:00",
+    "durum": "tamamlandı",
+    "hizmet": "Beslenme Danışmanlığı",
+    "ucret": 600,
+    "maliyet": 150
+  },
+  {
+    "randevu_id": 10,
+    "musteri_adi": "Deniz Koç",
+    "tarih": "10.12.2026",
+    "saat": "11:00",
+    "durum": "tamamlandı",
+    "hizmet": "Yoga Dersi",
+    "ucret": 350,
+    "maliyet": 100
+  },
+  {
+    "randevu_id": 11,
+    "musteri_adi": "Merve Polat",
+    "tarih": "11.12.2026",
+    "saat": "12:00",
+    "durum": "tamamlandı",
+    "hizmet": "Sauna",
+    "ucret": 400,
+    "maliyet": 120
+  },
+  {
+    "randevu_id": 12,
+    "musteri_adi": "Seda Kurt",
+    "tarih": "12.12.2026",
+    "saat": "14:00",
+    "durum": "iptal",
+    "hizmet": "Pilates",
+    "ucret": 450,
+    "maliyet": 150
+  },
+  {
+    "randevu_id": 13,
+    "musteri_adi": "Emre Yıldız",
+    "tarih": "14.12.2026",
+    "saat": "10:00",
+    "durum": "tamamlandı",
+    "hizmet": "Kişisel Antrenman",
+    "ucret": 700,
+    "maliyet": 250
+  },
+  {
+    "randevu_id": 14,
+    "musteri_adi": "Gizem Aksoy",
+    "tarih": "15.12.2026",
+    "saat": "15:00",
+    "durum": "tamamlandı",
+    "hizmet": "Cilt Bakımı",
+    "ucret": 900,
+    "maliyet": 400
+  },
+  {
+    "randevu_id": 15,
+    "musteri_adi": "Ayşe Yılmaz",
+    "tarih": "17.12.2026",
+    "saat": "10:00",
+    "durum": "aktif",
+    "hizmet": "Pilates",
+    "ucret": 450,
+    "maliyet": 150
+  },
+  {
+    "randevu_id": 16,
+    "musteri_adi": "Onur Taş",
+    "tarih": "18.12.2026",
+    "saat": "11:00",
+    "durum": "iptal",
+    "hizmet": "Sauna",
+    "ucret": 400,
+    "maliyet": 120
+  },
+  {
+    "randevu_id": 17,
+    "musteri_adi": "Büşra Erdem",
+    "tarih": "18.12.2026",
+    "saat": "11:00",
+    "durum": "aktif",
+    "hizmet": "Yoga Dersi",
+    "ucret": 350,
+    "maliyet": 100
+  },
+  {
+    "randevu_id": 18,
+    "musteri_adi": "Mehmet Kaya",
+    "tarih": "19.12.2026",
+    "saat": "14:00",
+    "durum": "aktif",
+    "hizmet": "Masaj",
+    "ucret": 800,
+    "maliyet": 300
+  },
+  {
+    "randevu_id": 19,
+    "musteri_adi": "Kerem Başaran",
+    "tarih": "21.12.2026",
+    "saat": "09:00",
+    "durum": "aktif",
+    "hizmet": "Kişisel Antrenman",
+    "ucret": 700,
+    "maliyet": 250
+  },
+  {
+    "randevu_id": 20,
+    "musteri_adi": "Pelin Sönmez",
+    "tarih": "22.12.2026",
+    "saat": "16:00",
+    "durum": "aktif",
+    "hizmet": "Cilt Bakımı",
+    "ucret": 900,
+    "maliyet": 400
+  }
+]
